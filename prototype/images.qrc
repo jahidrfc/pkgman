@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/abc.svg</file>
+        <file>images/cdm.png</file>
+        <file alias="check.svg">done_FILL0_wght400_GRAD0_opsz24.svg</file>
+    </qresource>
+</RCC>

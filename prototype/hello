@@ -1,0 +1,5 @@
+#include "hello"
+
+hello::hello(QObject *parent)
+    : QObject{parent}
+{}
